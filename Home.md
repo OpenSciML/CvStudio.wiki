@@ -1,4 +1,4 @@
-Welcome to the PyTorchCVStudio wiki!
+Welcome to the PyTorchCV Studio wiki!
 
 # **Documentation**
 
