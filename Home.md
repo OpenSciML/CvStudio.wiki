@@ -4,8 +4,8 @@ Welcome to the PyTorchCV Studio wiki!
 
 ## **Datasets**
 
-* Create dataset for classification task
-* Create dataset for detection task
+* [Dataset for classification task](https://github.com/haruiz/PytorchCvStudio/wiki/Dataset-for-classification-task)
+* [Dataset for detection task](https://github.com/haruiz/PytorchCvStudio/wiki/Dataset-for-detection-task)
 * Create dataset for segmentation task
 
 
