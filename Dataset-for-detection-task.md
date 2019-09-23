@@ -14,7 +14,7 @@ In PyTorchCV Studio select the first option (Datasets) on the top left.
 
 1. To create the dataset, click on add button. The **Create New Dataset** dialog box will appear.
 
-![](assets/images/wiki/create_new_dataset.png)
+![](https://github.com/haruiz/PytorchCvStudio/blob/master/assets/images/wiki/create_new_dataset.png)
 
 2. Enter a name and description (optional) for the dataset and click **OK**.
 
