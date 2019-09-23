@@ -31,7 +31,7 @@ In PyTorchCV Studio select the first option (Datasets) on the top left.
 
 ## Add images
 
-1. To add images, double click in the **Dataset**, a new window will open.
+1. To add images, double click in the **Dataset**, a new tab will open.
 
 ![](https://github.com/haruiz/PytorchCvStudio/blob/master/assets/images/wiki/select_dataset.png)
 
