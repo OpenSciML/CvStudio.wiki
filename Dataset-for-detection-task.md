@@ -10,7 +10,7 @@ Learn how to build a dataset for detection tasks through PyTorchCV Studio. Once 
 
 In PyTorchCV Studio select the first option (Datasets) on the top left.
 
-<img alt="" src="assets/images/wiki/datasets_option.png"></img>
+<img alt="" src="https://github.com/haruiz/PytorchCvStudio/blob/master/assets/images/wiki/datasets_option.png"></img>
 
 1. To create the dataset, click on add button. The **Create New Dataset** dialog box will appear.
 
