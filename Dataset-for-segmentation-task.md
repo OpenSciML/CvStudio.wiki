@@ -79,7 +79,7 @@ In PyTorchCV Studio select the first option (Datasets) on the top left.
 #### **Manually tagging**
 ***
 
-1. Select the **polygon** or **freehand* option from the panel on the bottom and draw a shape for the region of interest.
+1. Select the **polygon** or **freehand** option from the panel on the bottom and draw a shape for the region of interest.
 
 ![](https://github.com/haruiz/PytorchCvStudio/blob/master/assets/images/wiki/select_polygon_option.png)
 
@@ -112,7 +112,7 @@ In PyTorchCV Studio select the first option (Datasets) on the top left.
 
 ![](https://github.com/haruiz/PytorchCvStudio/blob/master/assets/images/wiki/pytorch_vision_models.png)
 
-4. Select one model and **Right click** for auto-label.
+4. Select one model and **Right click** for **Auto-Label**.
 
 ![](https://github.com/haruiz/PytorchCvStudio/blob/master/assets/images/wiki/auto_label_option.png)
 
