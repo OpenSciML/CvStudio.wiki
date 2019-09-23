@@ -1,1 +1,1 @@
-PyTorchCV Studio
+PyTorchCV Studio Docs
