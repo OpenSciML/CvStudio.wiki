@@ -54,7 +54,7 @@ In PyTorchCV Studio select the first option (Datasets) on the top left.
 
 ![](https://github.com/haruiz/PytorchCvStudio/blob/master/assets/images/wiki/image_detail.png)
 
-2. In this option you can do:
+2. In this window you can:
 
 * Create and edit labels.
 * Create, edit and delete annotations.
