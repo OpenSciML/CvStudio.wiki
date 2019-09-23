@@ -73,10 +73,7 @@ In PyTorchCV Studio select the first option (Datasets) on the top left.
 
 ### Annotate images
 
-* You can add/edit annotations and assign labels to a specific image. 
-* You can do annotations manually or auto-annotate images with a pretrained model to continue tagging the images by your own.
-
-#### Manually tagging
+You can add/edit annotations and assign labels to a specific image. 
 
 1. Select the **box** option from the panel on the bottom and draw a box on the region of interest.
 
